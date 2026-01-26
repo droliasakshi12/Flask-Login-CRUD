@@ -224,8 +224,8 @@ def insert_form():
         <tr>
         <td>
            name: <input type = "text" name = "name">
-           <a href = "/insert_product"  class = btn btn-primary > Sign In </a>
-           <a href =  "/customer_form"  class = btn btn-primary > Sign In </a>
+           <a href = "/insert_product"  class = btn btn-primary > insert product </a>
+           <a href =  "/customer_form"  class = btn btn-primary > insert customer </a>
         <br>
         <a href =  "/"  class = btn btn-primary >Back To Home</a>
        
@@ -243,7 +243,7 @@ def insert_form():
 def insert():
     hello_html ="""
         <h1> hello welcome to product insert page </h1>
-        <a href =  "/insert_product_form"  class = btn btn-primary > Sign In </a>
+        <a href =  "/insert_product_form"  class = btn btn-primary > insert product </a>
         <br>
 
             """
@@ -253,4 +253,5 @@ def insert():
 
 
 if __name__ == "__main__":
+
     app.run(debug= True)
