@@ -28,7 +28,7 @@ The customer can insert there details and later can login with the username and 
 | **Python** | Core programming language |
 | **Flask** | Web framework for backend routing & logic |
 | **HTML/CSS** | Front-end structure & styling |
-| **MySql**  | Database  |
+| **MySql**  | Database (pymysql)  |
 
 <br>
 
