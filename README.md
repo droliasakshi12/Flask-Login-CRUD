@@ -77,7 +77,7 @@ http://localhost:5000
 CREDITS 
 <br>
 Future Vision Computer Intitute <br>
-🌐 https://futurevisioncomputers.com/
+🌐 website - https://futurevisioncomputers.com/
 </br>
 
 <b><h5>Author</h5></b>
