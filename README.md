@@ -68,17 +68,15 @@ http://localhost:5000
 <br>
 
 <b><p>⭐ If you found this repository useful, consider giving it a star!</p>
-  <p>Happy Coding 🐍✨</p></b>
-<br>
+<p>Happy Coding 🐍✨</p></b>
+
 👤 Github  : [@droliasakshi12](https://github.com/droliasakshi12)<br>
-📩 Email   : droliasakshi601@gmail.com <br>
+📩 Email   : sakshidrolia12@gmail.com <br>
 🔗 Linkdin : https://www.linkedin.com/in/sakshi-drolia12<br>
-</br>
-CREDITS 
+<h4>Credits</h4>
+<b></b>Future Vision Computer Institute</b><BR>
+🌐 Website : https://futurevisioncomputers.com/
 <br>
-Future Vision Computer Intitute <br>
-🌐 website - https://futurevisioncomputers.com/
-</br>
 
 <b><h5>Author</h5></b>
 <h6><b>Sakshi Drolia</b></h6>
